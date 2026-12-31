@@ -1,0 +1,27 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Dependencies and generated output
+node_modules/
+.next/
+dist/
+out/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Browser tests and local research data
+playwright-report/
+test-results/
+playwright/.auth/
+/research-data/
+/recordings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
